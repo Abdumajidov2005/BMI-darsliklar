@@ -1,7 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #0F4C5C;
-  --color-accent: #E8A93B;
-  --color-paper: #FAF8F3;
+  --color-brand: #0f4c5c;
+  --color-accent: #e8a93b;
+  --color-paper: #faf8f3;
+}
+
+@layer {
+  .container_1200 {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .display_part {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .navLink {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
 }
